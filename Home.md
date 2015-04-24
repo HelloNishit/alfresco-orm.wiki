@@ -5,7 +5,10 @@ Alfresco ORM is a first class persistence framework with support for relate alfr
 This framework is promote developer to create modulated code, that gives maintainability and reduce bug. This framework helps developer to understated alfresco by object oriented and reduce coding time.
 
 List of Feature:
+
 1. Relate content model with POJO
 2. Give feature to create/update/delete content or folder with custom type to alfresco without understanding alfresco api.
-3. Give feature to search content in alfresco without understanding alfresco api.
-4. Validate data before reach to the alfresco.
+3. Feature to add custom Aspect to the custom type.
+4. Feature to associate content to the custom type.
+5. Give feature to search content in alfresco without understanding alfresco api.
+6. Validate data before reach to the alfresco.
